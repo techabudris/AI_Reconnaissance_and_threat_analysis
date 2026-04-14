@@ -1,0 +1,14 @@
+# Machine Learning & Data Processing
+joblib==1.4.0
+scikit-learn==1.4.1.post1
+pandas==2.2.1
+
+# Reporting & Terminal UI
+fpdf2==2.7.8
+rich==13.7.1
+
+# System Notifications
+plyer==2.1.0
+
+# Intelligence API (Optional but recommended)
+nvdlib==0.4.0
